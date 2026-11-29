@@ -1,5 +1,5 @@
 {
-  "versao": "26.11.29",
+  "versao": "26.11.29.1",
   "permissao": true,
-  "notas": "Botão novo na planilha de backlog do Feishu: preenche sozinho a Tratativa das abas F MAT RETIDOS e SEM MOV, rastreando cada código no JMS. Só preenche o que está vazio."
+  "notas": "Corrigido: o preenchimento das tratativas do backlog no Feishu não gravava nada. Guia atualizada com os treinamentos novos, botão para imprimir a declaração presencial do Mercado Livre e pedidos VIP de qualquer embarcador."
 }
