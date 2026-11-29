@@ -1,4 +1,5 @@
 @echo off
+rem JT-ATUALIZADOR-v1 (marca: sem ela o atualizador nao aceita a versao baixada)
 setlocal
 chcp 65001 >nul
 title Atualizar JT Express
@@ -10,6 +11,27 @@ rem ======================================
 rem O Windows 10/11 ja traz curl e tar; num PC muito antigo eles faltam
 where curl >nul 2>&1 || (echo. & echo Este Windows nao tem o "curl". Atualize o Windows e rode de novo. & goto erro)
 where tar >nul 2>&1 || (echo. & echo Este Windows nao tem o "tar". Atualize o Windows e rode de novo. & goto erro)
+
+rem ===== 0) O proprio atualizador se atualiza =====
+rem Baixa o atualizar-jt.bat do GitHub; se for diferente deste, se troca e abre
+rem de novo (com /novo, para nao entrar em laco). Sem internet, GitHub fora ou
+rem arquivo estranho (sem a marca do topo): segue com este mesmo.
+if /i "%~1"=="/novo" goto comecar
+set "BATNOVO=%TEMP%\jt-atualizar-%RANDOM%%RANDOM%.bat"
+echo Conferindo se o atualizador tem versao nova...
+curl -fsSL --connect-timeout 15 --max-time 60 -o "%BATNOVO%" "%REPO%/atualizar-jt.bat?t=%RANDOM%%RANDOM%" >nul 2>&1
+if errorlevel 1 goto sem_bat_novo
+findstr /b /c:"rem JT-ATUALIZADOR-v1" "%BATNOVO%" >nul 2>&1 || goto sem_bat_novo
+fc /b "%BATNOVO%" "%~f0" >nul 2>&1 && goto sem_bat_novo
+echo Atualizador novo encontrado: trocando e abrindo de novo...
+rem Tudo numa linha so: o cmd ja leu a linha inteira antes de o arquivo ser
+rem trocado, e chamar o .bat sem "call" passa a vez para o novo (este nao volta).
+copy /y "%BATNOVO%" "%~f0" >nul 2>&1 && (del /q "%BATNOVO%" >nul 2>&1 & "%~f0" /novo)
+rem Nao deu para trocar (pasta protegida?): roda a versao nova direto do TEMP desta vez
+"%BATNOVO%" /novo
+:sem_bat_novo
+if defined BATNOVO if exist "%BATNOVO%" del /q "%BATNOVO%" >nul 2>&1
+:comecar
 
 rem Pasta Documentos de quem estiver usando (funciona em qualquer PC,
 rem inclusive quando os Documentos ficam no OneDrive)

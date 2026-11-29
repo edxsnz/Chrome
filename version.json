@@ -1,5 +1,5 @@
 {
-  "versao": "26.11.27.3",
+  "versao": "26.11.29",
   "permissao": true,
-  "notas": "Listas pequenas (até 63 códigos) são consultadas na hora; listas maiores, uma a cada 1,1 segundo, para o JMS não bloquear."
+  "notas": "Botão novo na planilha de backlog do Feishu: preenche sozinho a Tratativa das abas F MAT RETIDOS e SEM MOV, rastreando cada código no JMS. Só preenche o que está vazio."
 }
