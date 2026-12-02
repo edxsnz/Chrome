@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.2.1",
+  "versao": "26.12.2.2",
   "permissao": true,
-  "notas": "Lote: campo Lotes ignorados, para os lotes que não são da coleta. Eles não são consultados nem aparecem para bipar."
+  "notas": "Corrigido: no backlog do Feishu, pacote com último status de expedição não chegou voltou a ficar como Expedido não chegou."
 }
