@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.2",
+  "versao": "26.12.2.1",
   "permissao": true,
-  "notas": "Backlog no Feishu: pacote já enviado para a SP RBP e lote de hoje com a tratativa certa, grava tudo de uma vez, só roda quando você clica e pergunta se é para preencher as vazias ou atualizar."
+  "notas": "Lote: campo Lotes ignorados, para os lotes que não são da coleta. Eles não são consultados nem aparecem para bipar."
 }
