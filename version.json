@@ -1,5 +1,5 @@
 {
-  "versao": "26.11.29.1",
+  "versao": "26.12.2",
   "permissao": true,
-  "notas": "Corrigido: o preenchimento das tratativas do backlog no Feishu não gravava nada. Guia atualizada com os treinamentos novos, botão para imprimir a declaração presencial do Mercado Livre e pedidos VIP de qualquer embarcador."
+  "notas": "Backlog no Feishu: pacote já enviado para a SP RBP e lote de hoje com a tratativa certa, grava tudo de uma vez, só roda quando você clica e pergunta se é para preencher as vazias ou atualizar."
 }
