@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.2.2",
+  "versao": "26.12.2.3",
   "permissao": true,
-  "notas": "Corrigido: no backlog do Feishu, pacote com último status de expedição não chegou voltou a ficar como Expedido não chegou."
+  "notas": "Backlog no Feishu: depois de simular, o botão Gravar agora grava o resultado sem consultar o JMS de novo."
 }
