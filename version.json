@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.4",
+  "versao": "26.12.4.1",
   "permissao": true,
-  "notas": "Cabo novo: um clique manda todos os códigos do lote no ritmo do celular e confere no app. Rode o atualizar-jt.bat para instalar."
+  "notas": "Cabo: a tela do celular fica acesa durante o uso. Rode o atualizar-jt.bat para instalar."
 }
