@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.2.3",
+  "versao": "26.12.4",
   "permissao": true,
-  "notas": "Backlog no Feishu: depois de simular, o botão Gravar agora grava o resultado sem consultar o JMS de novo."
+  "notas": "Cabo novo: um clique manda todos os códigos do lote no ritmo do celular e confere no app. Rode o atualizar-jt.bat para instalar."
 }
