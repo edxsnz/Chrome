@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.6.1",
+  "versao": "26.12.6.2",
   "permissao": true,
-  "notas": "O botão de copiar o endereço da base (Tickets) agora usa o endereço oficial do cadastro da J&T."
+  "notas": "O painel ⚡ do JMS mostra o prazo do recebimento do expedido não chegou: 6 horas a partir do deslacre do caminhão, com quanto falta."
 }
