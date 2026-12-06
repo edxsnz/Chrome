@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.6",
+  "versao": "26.12.6.1",
   "permissao": true,
-  "notas": "No Rastreamento do pacote do JMS, o cartão do destinatário ganhou botões para copiar nome, telefone, endereço ou tudo."
+  "notas": "O botão de copiar o endereço da base (Tickets) agora usa o endereço oficial do cadastro da J&T."
 }
