@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.5.1",
+  "versao": "26.12.6",
   "permissao": true,
-  "notas": "A extensão de antes voltou, com visual mais limpo. Resposta da cliente agora mostra só as perguntas para copiar."
+  "notas": "No Rastreamento do pacote do JMS, o cartão do destinatário ganhou botões para copiar nome, telefone, endereço ou tudo."
 }
