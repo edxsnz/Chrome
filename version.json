@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.8",
+  "versao": "26.12.8.1",
   "permissao": true,
-  "notas": "Com o painel ⚡ ligado, o aviso que ficava atrapalhando a tela do JMS some sozinho."
+  "notas": "No Lote, um clique em Cabo faz a maratona toda pelo celular, lote por lote, até o último. Rode o atualizar-jt.bat de novo."
 }
