@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.6.2",
+  "versao": "26.12.8",
   "permissao": true,
-  "notas": "O painel ⚡ do JMS mostra o prazo do recebimento do expedido não chegou: 6 horas a partir do deslacre do caminhão, com quanto falta."
+  "notas": "Com o painel ⚡ ligado, o aviso que ficava atrapalhando a tela do JMS some sozinho."
 }
