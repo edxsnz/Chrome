@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.8.1",
+  "versao": "26.12.9",
   "permissao": true,
-  "notas": "No Lote, um clique em Cabo faz a maratona toda pelo celular, lote por lote, até o último. Rode o atualizar-jt.bat de novo."
+  "notas": "O Rastreamento do pacote do JMS mostra a cidade de cada base (ex.: SP BRE · Barueri/SP). Para carregar a lista, abra a aba Endereço de bases do Material de apoio no Feishu e clique em Atualizar bases do rastreio."
 }
