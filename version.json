@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.9",
+  "versao": "26.12.11",
   "permissao": true,
-  "notas": "O Rastreamento do pacote do JMS mostra a cidade de cada base (ex.: SP BRE · Barueri/SP). Para carregar a lista, abra a aba Endereço de bases do Material de apoio no Feishu e clique em Atualizar bases do rastreio."
+  "notas": "Sino novo no topo: aviso do expedido não chegou (vem desligado). No horário do aviso, a extensão chateia na tela até o painel ⚡ conferir o recebimento no JMS. Agora ela pede para mostrar notificações."
 }
