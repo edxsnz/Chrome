@@ -1,0 +1,7 @@
+# Repositorio PUBLICO (kill switch): so sobe o version.json.
+# O zip e o atualizador vao para o repositorio privado (publicar.py).
+# Tudo o mais (codigo-fonte, CLAUDE.md, chave, .privado) fica so no PC.
+/*
+!/.gitignore
+!/.gitattributes
+!/version.json
