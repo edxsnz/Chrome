@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.13.1",
+  "versao": "26.12.14",
   "permissao": true,
-  "notas": "Textos da extensão revisados: mais curtos e diretos. Nada mudou no funcionamento."
+  "notas": "Correções no Preencher, no painel do JMS e no envio pelo cabo."
 }
