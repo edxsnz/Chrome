@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.13",
+  "versao": "26.12.13.1",
   "permissao": true,
-  "notas": "Mais privacidade: os dados da cliente somem sozinhos no fim do dia ou depois de 4 h parados. Se a extensão for desativada, ela avisa e apaga o que guardou. O atualizador mudou: peça o novo ao Edson."
+  "notas": "Textos da extensão revisados: mais curtos e diretos. Nada mudou no funcionamento."
 }
