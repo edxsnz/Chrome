@@ -1,5 +1,5 @@
 {
-  "versao": "26.12.14",
+  "versao": "26.12.17",
   "permissao": true,
-  "notas": "Correções no Preencher, no painel do JMS e no envio pelo cabo."
+  "notas": "A tela do celular não fica mais acesa a noite toda depois de usar o cabo."
 }
